@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.SignUpActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:scrollbars="none"
+        android:fitsSystemWindows="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imgTop"
+                android:layout_width="118dp"
+                android:layout_height="132dp"
+                android:layout_marginTop="59dp"
+                android:gravity="center"
+                android:src="@drawable/img_top"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textTop"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Signup for your SafeStarr\nGPS Account"
+                android:textAlignment="center"
+                android:textColor="@color/textBoldColor"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/imgTop" />
+
+            <TextView
+                android:id="@+id/txtname"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="15dp"
+                android:inputType="textPersonName"
+                android:text="Full Name"
+                android:textColor="@color/textBoldColor"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textTop" />
+
+            <EditText
+                android:id="@+id/etFullName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="32dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/et_background"
+                android:hint="Enter Name"
+                android:minHeight="50dp"
+                android:maxLines="1"
+                android:maxLength="20"
+                android:inputType="textPersonName"
+                android:paddingHorizontal="10dp"
+                android:textColorHint="#B19B9B"
+                android:textSize="15sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/txtname" />
+
+            <TextView
+                android:id="@+id/txtUsername"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="15dp"
+                android:inputType="textPersonName"
+                android:text="User Name"
+                android:textColor="@color/textBoldColor"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/etFullName" />
+
+            <EditText
+                android:id="@+id/etUserName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="32dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/et_background"
+                android:hint="Enter Username"
+                android:minHeight="50dp"
+                android:inputType="textPersonName"
+                android:paddingHorizontal="10dp"
+                android:textColorHint="#B19B9B"
+                android:textSize="15sp"
+                app:layout_constraintTop_toBottomOf="@id/txtUsername" />
+
+            <TextView
+                android:id="@+id/txtemail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="15dp"
+                android:text="Email"
+                android:textColor="@color/textBoldColor"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/etUserName" />
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="32dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/et_background"
+                android:hint="Enter Email"
+                android:maxLines="1"
+                android:inputType="textWebEmailAddress"
+                android:minHeight="50dp"
+                android:paddingHorizontal="10dp"
+                android:textColorHint="#B19B9B"
+                android:textSize="15sp"
+                app:layout_constraintTop_toBottomOf="@id/txtemail" />
+
+            <TextView
+                android:id="@+id/txtpwd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="15dp"
+                android:text="Password"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/etEmail" />
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="32dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/et_background"
+                android:drawableEnd="@drawable/ic_toggle_on"
+                android:hint="Enter Password"
+                android:inputType="textWebPassword"
+                android:maxLines="1"
+                android:maxLength="15"
+                android:minHeight="50dp"
+                android:paddingHorizontal="10dp"
+                android:textColorHint="#B19B9B"
+                android:textSize="15sp"
+                app:layout_constraintTop_toBottomOf="@id/txtpwd" />
+
+            <TextView
+                android:id="@+id/txtrptpwd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="15dp"
+                android:text="Repeat Password"
+                android:textColor="@color/textBoldColor"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/etPassword" />
+
+            <EditText
+                android:id="@+id/etRepeatpwd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="32dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/et_background"
+                android:drawableEnd="@drawable/ic_toggle_on"
+                android:hint="Repeat Password"
+                android:inputType="textWebPassword"
+                android:maxLines="1"
+                android:maxLength="15"
+                android:minHeight="50dp"
+                android:paddingHorizontal="10dp"
+                android:textColorHint="#B19B9B"
+                android:textSize="15sp"
+                app:layout_constraintTop_toBottomOf="@id/txtrptpwd" />
+
+            <CheckBox
+                android:id="@+id/cb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:checked="false"
+                android:padding="5dp"
+                android:text="I agree to "
+                android:textSize="13sp"
+                android:textColor="@color/textBoldColor"
+                app:layout_constraintStart_toStartOf="@id/etRepeatpwd"
+                app:layout_constraintTop_toBottomOf="@id/etRepeatpwd" />
+
+            <TextView
+                android:id="@+id/termAndCondition"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingVertical="10dp"
+                android:text="@string/term_condition"
+                android:textColor="#108BEC"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/cb"
+                app:layout_constraintStart_toEndOf="@id/cb"
+                app:layout_constraintTop_toTopOf="@id/cb" />
+
+            <Button
+                android:id="@+id/btnSignup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="32dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/et_background"
+                android:backgroundTint="@color/primaryColor"
+                android:minHeight="50dp"
+                android:text="Signup"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textAllCaps="false"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/tvLogin"
+                app:layout_constraintTop_toBottomOf="@id/cb" />
+
+            <TextView
+                android:id="@+id/tvLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingVertical="10dp"
+                android:text="@string/login"
+                android:layout_marginBottom="22dp"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:textColor="@color/textBoldColor"
+                android:layout_marginTop="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnSignup" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

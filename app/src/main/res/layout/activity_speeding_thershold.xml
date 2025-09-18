@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ui.SpeedingThresholdActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/white"
+        android:layout_marginTop="30dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:navigationIcon="@drawable/ic_back" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#26000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/appBarLayout" />
+
+    <TextView
+        android:id="@+id/tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:elevation="10dp"
+        android:fontFamily="@font/urbanist"
+        android:gravity="center"
+        android:text="Speeding Threshold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/appBarLayout"
+        app:layout_constraintEnd_toEndOf="@+id/appBarLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/appBarLayout" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupThreshold"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view">
+
+        <RadioButton
+            android:id="@+id/radioAtSpeed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:padding="5dp"
+            android:text="At speed limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_one"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+
+        <RadioButton
+            android:id="@+id/radioFiveKmAbove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginTop="18dp"
+            android:padding="5dp"
+            android:text="5 km/h above limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_two"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+
+        <RadioButton
+            android:id="@+id/radioTenKmAbove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginTop="18dp"
+            android:padding="5dp"
+            android:text="10 km/h above limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_three"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+
+        <RadioButton
+            android:id="@+id/radioFifteenKmAbove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginTop="18dp"
+            android:padding="5dp"
+            android:text="15 km/h above limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_four"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+
+        <RadioButton
+            android:id="@+id/radioTwentyKmAbove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginTop="18dp"
+            android:padding="5dp"
+            android:text="20 km/h above limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_five"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+
+        <RadioButton
+            android:id="@+id/radioFivePerAbove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginTop="18dp"
+            android:padding="5dp"
+            android:text="5% above limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_six"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+
+        <RadioButton
+            android:id="@+id/radioTenPerAbove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginTop="18dp"
+            android:padding="5dp"
+            android:text="10% above limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_seven"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+
+        <RadioButton
+            android:id="@+id/radioFifteenPerAbove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginTop="18dp"
+            android:padding="5dp"
+            android:text="15% above limit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:button="@null"
+            android:drawableEnd="@drawable/ic_radio_button"
+            android:drawablePadding="8dp" />
+
+        <View
+            android:id="@+id/view_eight"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="30dp"
+            android:background="#DADADA" />
+    </RadioGroup>
+</androidx.constraintlayout.widget.ConstraintLayout>

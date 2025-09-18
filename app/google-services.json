@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "402801684979",
+    "project_id": "safe-starr-gps",
+    "storage_bucket": "safe-starr-gps.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402801684979:android:81aa500bfcda5ac9496286",
+        "android_client_info": {
+          "package_name": "com.appistan.profilemanagment"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "402801684979-spb8p2q7nltcn5qv0d6fvvi4f9vja7q2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appistan.profilemanagment",
+            "certificate_hash": "e319b75521fc0190796ddfb2b74481f7592ea74b"
+          }
+        },
+        {
+          "client_id": "402801684979-509p4bsohje0sl0ggotn384kf717dm6r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV26dyZsA5GkIEh-aMCm3Me7lktGAe-2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "402801684979-509p4bsohje0sl0ggotn384kf717dm6r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "402801684979-bvu1r4ktr0k4vd76420ufmbhi7950uc4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "appistan.Safe-Starr-GPS"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402801684979:android:49f32ad8629d9cce496286",
+        "android_client_info": {
+          "package_name": "com.example.safestarr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "402801684979-gamkq63ii37hl9kmjmoe11vocsi088fp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.safestarr",
+            "certificate_hash": "55c8b37faf1e3f65ee632f57277982d5b6d6c2c2"
+          }
+        },
+        {
+          "client_id": "402801684979-509p4bsohje0sl0ggotn384kf717dm6r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV26dyZsA5GkIEh-aMCm3Me7lktGAe-2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "402801684979-509p4bsohje0sl0ggotn384kf717dm6r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "402801684979-bvu1r4ktr0k4vd76420ufmbhi7950uc4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "appistan.Safe-Starr-GPS"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

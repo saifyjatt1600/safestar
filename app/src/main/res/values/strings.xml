@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SafeStarr</string>
+    <string name="signup">Don’t have an account? <b><font color="#EA4B07">Signup</font></b></string>
+    <string name="login">Already have an account? <b><font color="#EA4B07">Login</font></b> </string>
+    <string name="term_condition"><u>Terms and Condition</u></string>
+    <string name="rememberPassword">Remember Password? <b><font color="#EA4B07">Login</font></b></string>
+    <string name="didntreceive">Didn\'t receive password? <b><font color="#EA4B07">Resend</font></b></string>
+    <string name="allow_safestarr_gps_to_use_nyour_location">Allow “<font color="#EA4B07">SafeStarr GPS</font>” to use\n your location</string>
+    <string name="this_is_only_for_address_purposes_or_n_nearby_danger_locations_pinpoint_your_n_exact_location_on_the_map_to_identify_n_potential_threats">This is only for address purposes or\n nearby danger locations. Pinpoint your\n exact location on the map to identify\n potential threats.</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="PasswordRequestDone">SafeStarr GPS ️ has emailed your\n password reset link. Please check\n your email to confirm.</string>
+    <string name="NoWorry">No worries! It happens! Please provide your email address for SafeStarr GPS ️ to send you a password reset link.</string>
+    <string name="image_content_description">Location image</string>
+    <string name="mapbox_access_token">sk.eyJ1Ijoic2FmZXN0YXJyMjQiLCJhIjoiY20yanoweWN4MGM5azJqcjB4MXB0MHlkbiJ9.hnY2w0LDzF247pXu5qckHQ</string>
+    <string name="journey_detail"><![CDATA[My Location->Brooklyn Bridge, New York]]></string>
+
+</resources>

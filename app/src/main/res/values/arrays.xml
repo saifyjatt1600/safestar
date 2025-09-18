@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="gender">
+        <item>Select your Gender</item>
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="Categories">
+        <item> Select a Category</item>
+        <item>Racially Discriminatory Area</item>
+        <item>High Violent Crime</item>
+        <item>Car Jacking</item>
+        <item>Historical Sundown Towns</item>
+        <item>Historical Sundown Towns</item>
+        <item>High Crime Areas</item>
+        <item>Kidnappings</item>
+        <item>High Car Theft Area</item>
+        <item>Registered Sex Offenders</item>
+    </string-array>
+</resources>

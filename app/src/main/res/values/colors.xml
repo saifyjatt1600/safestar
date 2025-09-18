@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryColor">#EA4B07</color>
+    <color name="red">#FF0000</color>
+    <color name="etColor">#F9F9F9</color>
+    <color name="textBoldColor">#181E22</color>
+    <color name="etBackgroundColor">#F6F6F6</color>
+    <color name="burnt_orange">#EA4B07</color>
+    <color name="gray">#838BA1</color>
+    <color name="buttonText">#5F5F5F</color>
+    <color name="unselectedButton">#F8F8F8</color>
+    <color name="hint">#94979F</color>
+    <color name="label_color">#484848</color>
+    <color name="et_baground">#81818166</color>
+    <color name="textC">#263238</color>
+    <color name="textColor">#9A9A9A</color>
+    <color name="grey">#94979F</color>
+    <color name="theme">#EA4B07</color>
+    <color name="unread_notification">#94979F</color>
+    <color name="un_check">#BDBDBD</color>
+    <color name="view">#F3F3F3</color>
+</resources>

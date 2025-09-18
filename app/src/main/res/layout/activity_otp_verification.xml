@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.OtpVerificationActivity">
+
+    <ImageView
+        android:id="@+id/back"
+        android:layout_width="41dp"
+        android:layout_height="41dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="56dp"
+        android:background="@drawable/back_btn_background"
+        android:padding="10dp"
+        android:src="@drawable/back_arrow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="18dp"
+        android:text="Otp Verification"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/back" />
+
+    <TextView
+        android:id="@+id/text2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="22dp"
+        android:layout_marginTop="5dp"
+        android:text="Enter the verification code we just sent on your email address."
+        android:textColor="#8391A1"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/text1" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/otpContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="30dp"
+        app:layout_constraintTop_toBottomOf="@id/text2">
+
+        <EditText
+            android:id="@+id/otpBox1"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:background="@drawable/fill_box_bg"
+            android:gravity="center"
+            android:maxLength="1"
+            android:textColor="#EA4B07"
+            android:textSize="15sp"
+            android:inputType="number"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/otpBox2"
+            app:layout_constraintHorizontal_chainStyle="spread"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/otpBox2"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:background="@drawable/fill_box_bg"
+            android:gravity="center"
+            android:maxLength="1"
+            android:textColor="#EA4B07"
+            android:textColorHint="#94979F"
+            android:textSize="15sp"
+            android:inputType="number"
+            android:layout_marginStart="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/otpBox3"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/otpBox1"
+            app:layout_constraintTop_toTopOf="parent" />
+        <EditText
+            android:id="@+id/otpBox3"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:background="@drawable/fill_box_bg"
+            android:gravity="center"
+            android:maxLength="1"
+            android:layout_marginStart="10dp"
+            android:textColor="#EA4B07"
+            android:textColorHint="#94979F"
+            android:textSize="15sp"
+            android:inputType="number"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/otpBox4"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/otpBox2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/otpBox4"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:background="@drawable/emty_box_bg"
+            android:gravity="center"
+            android:maxLength="1"
+            android:textColor="#EA4B07"
+            android:textColorHint="#94979F"
+            android:layout_marginStart="10dp"
+            android:textSize="15sp"
+            android:inputType="number"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/otpBox3"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/btnSendCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/et_background"
+        android:gravity="center"
+        android:minHeight="50dp"
+        android:text="Verify"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/otpContainer" />
+
+    <TextView
+        android:id="@+id/resend"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:paddingVertical="10dp"
+        android:text="@string/didntreceive"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnSendCode" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

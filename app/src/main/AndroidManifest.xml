@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SafeStarr"
+        tools:targetApi="31">
+        <activity
+            android:name=".ui.ManageAiAlertActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SubscriptionPlanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.EditPostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.MyCommunityPostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AddCommunityPostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.CommunityFeedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AllReviewsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GiveRatingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GalleryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.LiveDriveActivity"
+            android:exported="false" />
+        
+        <activity android:name=".ui.MapboxMapActivity"
+            android:exported="false"/>
+
+        <service
+            android:name=".services.NotificationListenerService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <service
+            android:name=".services.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".ui.OtpVerificationActivity"
+            android:exported="false" />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAU_WeYjLv8UG8sa58i7GdVziv9N3iE-PQ" />
+
+        <meta-data
+            android:name="com.mapbox.token"
+            android:value="pk.eyJ1Ijoic2FmZXN0YXJyMjQiLCJhIjoiY21lNm9vdTV3MHd5NTJsczF1ZHk3cTZ0ayJ9.FwHRrHHUkQVNGouEA0BSFg" />
+
+        <activity
+            android:name=".ui.PersonLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.LinkSentDoneActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.MapsActivity"
+            android:exported="false"
+            android:label="@string/title_activity_maps" />
+        <activity
+            android:name=".ui.LocationPermissionActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.SearchLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.DashboardActivity"
+            android:exported="false"
+            android:label="@string/title_activity_maps" />
+        <activity
+            android:name=".ui.LocationDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.CompleteProfileActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SaveDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.EmergencyContactsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ReportSuspiciousActivitiesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AddSuspiciousActivityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.EditSuspiciousActivityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ConcernsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.SplashScreenActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.SignInActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.EditProfileActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.ContactUsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AboutUsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.UpdateConcernsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.MyUnsafeLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AddUnsafeLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.EditUnsafeLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.NotificationSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ShowSpeedLimitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SpeedingThresholdActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SpeedometerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.NavigationSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.PrivacyPolicyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.TermsAndConditionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SavedLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.MainSearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.CategoriesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SoundSettingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.OnTheWayActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.NotificationActivity"
+            android:exported="true" />
+    </application>
+</manifest>

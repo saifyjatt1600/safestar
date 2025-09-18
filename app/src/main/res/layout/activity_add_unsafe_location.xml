@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="ui.AddUnsafeLocationActivity"
+    android:background="@color/white"
+    android:clipToPadding="false"
+    android:fitsSystemWindows="true"
+    android:id="@+id/main">
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+        <ImageView
+            android:id="@+id/close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginTop="54dp"
+            android:src="@drawable/close_black"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/mainText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Add New UnSafe Location"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/close"
+            app:layout_constraintTop_toBottomOf="@id/close" />
+
+        <TextView
+            android:id="@+id/txtAddImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Add images"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/close"
+            app:layout_constraintTop_toBottomOf="@id/mainText" />
+
+        <TextView
+            android:id="@+id/counting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="20dp"
+            android:text="(01 to 10)"
+            android:textColor="#949494"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="@id/txtAddImage"
+            app:layout_constraintStart_toEndOf="@id/txtAddImage"
+            app:layout_constraintTop_toTopOf="@id/txtAddImage" />
+
+        <ImageView
+            android:id="@+id/addMore"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_margin="30dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/add_other_items"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtAddImage" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvAddImage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="22dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="25dp"
+            android:overScrollMode="never"
+            android:scrollbars="none"
+            android:layout_marginStart="5dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="@id/addMore"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/addMore"
+            app:layout_constraintTop_toTopOf="@id/addMore"
+            tools:listitem="@layout/item_add_image"
+            tools:itemCount="5"/>
+        <TextView
+            android:id="@+id/txtAddDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Add more Details"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/close"
+            app:layout_constraintTop_toBottomOf="@id/addMore" />
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/et_background"
+            android:hint="Your Subject"
+            android:inputType="text"
+            android:maxLength="40"
+            android:paddingStart="16dp"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtAddDetail" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutspCategory"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/et_background"
+            android:focusable="false"
+            android:paddingHorizontal="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etTitle">
+
+            <Spinner
+                android:id="@+id/spCategory"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:background="@drawable/spinner_background"
+                android:dropDownWidth="300dp"
+                android:gravity="end|center_vertical"
+                android:popupBackground="@color/white"
+                android:spinnerMode="dropdown" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/et_background"
+            android:drawableEnd="@drawable/adress_drawable"
+            android:drawablePadding="15dp"
+            android:focusable="false"
+            android:hint="Address"
+            android:inputType="phone"
+            android:minHeight="50dp"
+            android:paddingHorizontal="10dp"
+            android:textColorHint="#B19B9B"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@id/layoutspCategory" />
+
+        <EditText
+            android:id="@+id/et_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/et_background"
+            android:gravity="top"
+            android:hint="Your feedback is important to us."
+            android:lines="6"
+            android:maxLength="1000"
+            android:maxLines="6"
+            android:paddingStart="16dp"
+            android:paddingTop="12dp"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etAddress" />
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPublish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="85dp"
+            android:background="@drawable/btn_background"
+            android:gravity="center"
+            android:minHeight="50dp"
+            android:text="Publish"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/et_description" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
